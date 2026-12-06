@@ -9,7 +9,7 @@ import os
 
 JOKE = (
     "I asked the AI to write my autobiography and it finished "
-    "in one sentence: 'They tried.'"
+    "in one sentence: 'He peaked at the tutorial.'"
 )
 
 OUTPUT_PATH = "/output/entry.txt"
